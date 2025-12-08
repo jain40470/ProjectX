@@ -6,11 +6,7 @@ from routes.customer_sentiment import predict_sentiment
 
 app = FastAPI()
 
-origins = [
-    "*",
-    "http://localhost",
-    "http://localhost:3000",
-]
+origins = ["http://localhost:3000"]
 
 app.add_middleware(
     CORSMiddleware,

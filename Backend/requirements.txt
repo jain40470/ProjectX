@@ -2,3 +2,5 @@ pydantic
 torch
 scikit-learn
 scikit-learn
+uvicorn[standard]
+gunicorn  
