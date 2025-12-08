@@ -1,4 +1,4 @@
 pydantic
-pytorch
+torch
 scikit-learn
 scikit-learn
