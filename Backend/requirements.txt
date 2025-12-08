@@ -1,2 +1,4 @@
 pydantic
+pytorch
+scikit-learn
 scikit-learn
