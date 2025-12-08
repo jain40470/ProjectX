@@ -18,7 +18,6 @@ app.add_middleware(
 
 
 @app.post("/api/predict",response_model=CustomerSentiment)
-
 async def predictsentiment(data: CustomerReviewInput):    
 
     return await predict_sentiment(data)
